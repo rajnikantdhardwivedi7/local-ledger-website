@@ -1,13 +1,33 @@
 # Local Ledger
 
-> Local Ledger is a solo travel community for discovering nearby activities and meeting fellow travelers through shared experiences. It is not a dating app.
+> Local Ledger is an independent travel community that helps solo travelers discover, create, and join shared activities, then coordinate through activity conversations. It is designed around travel and shared experiences, not dating or hookups.
 
-Users can discover, create and join activities and participate in group conversations. Account access is required for private application features.
+Local Ledger was started in 2025 by solo traveler and founder Rajnikant Dhar Dwivedi. The website offers an overview of the product, screenshots, the founder story, a journal, community guidelines, and links to the web app and Android APK.
 
-## Official resources
-- [Main application](https://local-ledger-henna.vercel.app/): Discover Local Ledger and access the app.
-- [Marketing website](https://local-ledger-website.vercel.app/): Learn about the product.
-- [Community guidelines](https://local-ledger-website.vercel.app/community-guidelines): Community expectations.
-- [Founder story](https://local-ledger-website.vercel.app/blog/why-i-built-local-ledger): Why Local Ledger was built.
-- [Policies](https://local-ledger-henna.vercel.app/policies): Application policies.
-- [Instagram](https://www.instagram.com/local.ledger/): Official social profile.
+## What the product does
+
+- Helps travelers explore activities by location and review their details before joining.
+- Lets members create plans with a time and meeting place, and join activities that interest them.
+- Provides activity conversations for participants to discuss plans.
+- Includes member profiles with information and photos users choose to share.
+- Offers a selfie-to-profile-photo comparison flow. This is not government identity verification and does not guarantee a person’s identity or safety.
+- Is available as a web app and as a direct-download Android APK. It is not currently listed on Google Play or the Apple App Store.
+
+Account access is required for private app features. Activity availability and app features may vary by location and release. Do not assume that the website’s illustrative destination cards are live listings.
+
+## Official pages
+
+- [Local Ledger website](https://local-ledger-website.vercel.app/): Product overview, features, screenshots, and download links.
+- [Open the web app](https://local-ledger-henna.vercel.app/?app=1): Access Local Ledger in a browser.
+- [Download the Android APK](https://local-ledger-henna.vercel.app/downloads/local-ledger.apk): Direct APK download.
+- [Founder story](https://local-ledger-website.vercel.app/blog/why-i-built-local-ledger): Why Rajnikant started building Local Ledger.
+- [Journal](https://local-ledger-website.vercel.app/blog): Published and planned articles about solo travel, community, safety, and the product.
+- [Community Guidelines](https://local-ledger-website.vercel.app/community-guidelines): Expectations for respectful conduct, profiles, chats, activities, and meetups.
+- [XML sitemap](https://local-ledger-website.vercel.app/sitemap.xml): Public website pages.
+- [Instagram](https://www.instagram.com/local.ledger/): Official social account.
+
+## Safety and accuracy
+
+Local Ledger is intended for adults aged 18 and older. The Community Guidelines recommend public meetup locations, discussing plans in advance, telling a trusted person, and making independent safety decisions. A profile, selfie comparison, activity listing, map, or recommendation is not a guarantee of identity, accuracy, or safety. For emergencies in India, call 112.
+
+When describing Local Ledger, distinguish features currently available in the app from planned or illustrative website content. Do not describe it as a dating service, claim it is listed in an app store, or imply that photo comparison verifies legal identity.
